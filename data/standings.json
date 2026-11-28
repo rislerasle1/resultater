@@ -1,5 +1,5 @@
 {
-  "oppdatert": "28.11.2026, 11:42",
+  "oppdatert": "28.11.2026, 19:38",
   "tabeller": [
     {
       "navn": "U14B",
@@ -18,23 +18,23 @@
         },
         {
           "plass": 2,
-          "lag": "Tønsberg",
-          "logo": "data/logoer/1011252.jpg",
+          "lag": "Ringerike",
+          "logo": "data/logoer/22629.png",
           "gp": 6,
           "pts": 14,
-          "gf": 24,
-          "ga": 12,
-          "diff": 12
+          "gf": 37,
+          "ga": 14,
+          "diff": 23
         },
         {
           "plass": 3,
-          "lag": "Ringerike",
-          "logo": "data/logoer/22629.png",
-          "gp": 5,
-          "pts": 12,
-          "gf": 32,
-          "ga": 11,
-          "diff": 21
+          "lag": "Tønsberg",
+          "logo": "data/logoer/1011252.jpg",
+          "gp": 7,
+          "pts": 14,
+          "gf": 27,
+          "ga": 17,
+          "diff": 10
         },
         {
           "plass": 4,
@@ -222,6 +222,16 @@
         },
         {
           "plass": 2,
+          "lag": "Skien",
+          "logo": "data/logoer/600446.png",
+          "gp": 7,
+          "pts": 10,
+          "gf": 38,
+          "ga": 14,
+          "diff": 24
+        },
+        {
+          "plass": 3,
           "lag": "Hasle-Løren",
           "logo": "data/logoer/600633.jpg",
           "gp": 8,
@@ -229,16 +239,6 @@
           "gf": 46,
           "ga": 40,
           "diff": 6
-        },
-        {
-          "plass": 3,
-          "lag": "Skien",
-          "logo": "data/logoer/600446.png",
-          "gp": 6,
-          "pts": 9,
-          "gf": 38,
-          "ga": 14,
-          "diff": 24
         },
         {
           "plass": 4,
@@ -252,6 +252,16 @@
         },
         {
           "plass": 5,
+          "lag": "Kristiansand/Idda",
+          "logo": "data/logoer/23868.png",
+          "gp": 7,
+          "pts": 7,
+          "gf": 25,
+          "ga": 22,
+          "diff": 3
+        },
+        {
+          "plass": 6,
           "lag": "Frisk Asker/Jutul 2",
           "logo": "data/logoer/910033.png",
           "gp": 9,
@@ -261,34 +271,24 @@
           "diff": -3
         },
         {
-          "plass": 6,
-          "lag": "Kristiansand/Idda",
-          "logo": "data/logoer/23868.png",
-          "gp": 6,
-          "pts": 5,
-          "gf": 18,
-          "ga": 21,
-          "diff": -3
-        },
-        {
           "plass": 7,
-          "lag": "Nes",
-          "logo": "data/logoer/20599.png",
-          "gp": 7,
-          "pts": 2,
-          "gf": 19,
-          "ga": 60,
-          "diff": -41
-        },
-        {
-          "plass": 8,
           "lag": "Tromsø",
           "logo": "data/logoer/860122.png",
-          "gp": 6,
-          "pts": 2,
+          "gp": 7,
+          "pts": 3,
           "gf": 11,
           "ga": 53,
           "diff": -42
+        },
+        {
+          "plass": 8,
+          "lag": "Nes",
+          "logo": "data/logoer/20599.png",
+          "gp": 8,
+          "pts": 2,
+          "gf": 20,
+          "ga": 67,
+          "diff": -47
         },
         {
           "plass": 9,
@@ -309,23 +309,23 @@
       "lag": [
         {
           "plass": 1,
-          "lag": "Hasle-Løren",
-          "logo": "data/logoer/982477.jpg",
-          "gp": 9,
-          "pts": 12,
-          "gf": 54,
-          "ga": 36,
-          "diff": 18
+          "lag": "Furuset",
+          "logo": "data/logoer/966263.png",
+          "gp": 10,
+          "pts": 13,
+          "gf": 72,
+          "ga": 33,
+          "diff": 39
         },
         {
           "plass": 2,
-          "lag": "Furuset",
-          "logo": "data/logoer/966263.png",
-          "gp": 9,
-          "pts": 11,
-          "gf": 59,
-          "ga": 30,
-          "diff": 29
+          "lag": "Hasle-Løren",
+          "logo": "data/logoer/982477.jpg",
+          "gp": 10,
+          "pts": 12,
+          "gf": 57,
+          "ga": 49,
+          "diff": 8
         },
         {
           "plass": 3,
@@ -368,11 +368,11 @@
           "plass": 1,
           "lag": "IHK Sparta Sarp",
           "logo": "data/logoer/19580.png",
-          "gp": 10,
-          "pts": 27,
-          "gf": 56,
-          "ga": 14,
-          "diff": 42
+          "gp": 11,
+          "pts": 30,
+          "gf": 65,
+          "ga": 15,
+          "diff": 50
         },
         {
           "plass": 2,
@@ -428,11 +428,11 @@
           "plass": 7,
           "lag": "Furuset",
           "logo": "data/logoer/188173.png",
-          "gp": 8,
+          "gp": 9,
           "pts": 2,
-          "gf": 17,
-          "ga": 45,
-          "diff": -28
+          "gf": 18,
+          "ga": 54,
+          "diff": -36
         }
       ]
     },
@@ -592,11 +592,11 @@
           "plass": 2,
           "lag": "Storhamar Elite",
           "logo": "data/logoer/708311.png",
-          "gp": 17,
-          "pts": 37,
-          "gf": 68,
-          "ga": 31,
-          "diff": 37
+          "gp": 18,
+          "pts": 40,
+          "gf": 72,
+          "ga": 32,
+          "diff": 40
         },
         {
           "plass": 3,
@@ -612,11 +612,11 @@
           "plass": 4,
           "lag": "Nidaros",
           "logo": "data/logoer/770066.png",
-          "gp": 17,
+          "gp": 18,
           "pts": 30,
-          "gf": 52,
-          "ga": 47,
-          "diff": 5
+          "gf": 53,
+          "ga": 51,
+          "diff": 2
         },
         {
           "plass": 5,
@@ -642,11 +642,11 @@
           "plass": 7,
           "lag": "Narvik",
           "logo": "data/logoer/27416.png",
-          "gp": 18,
-          "pts": 17,
-          "gf": 40,
-          "ga": 64,
-          "diff": -24
+          "gp": 19,
+          "pts": 20,
+          "gf": 44,
+          "ga": 66,
+          "diff": -22
         },
         {
           "plass": 8,
@@ -662,11 +662,11 @@
           "plass": 9,
           "lag": "Lillehammer Elite",
           "logo": "data/logoer/852911.png",
-          "gp": 18,
+          "gp": 19,
           "pts": 7,
-          "gf": 36,
-          "ga": 75,
-          "diff": -39
+          "gf": 38,
+          "ga": 79,
+          "diff": -41
         },
         {
           "plass": 10,

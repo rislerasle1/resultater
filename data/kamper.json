@@ -1,5 +1,5 @@
 {
-  "oppdatert": "28.11.2026, 11:42",
+  "oppdatert": "28.11.2026, 19:38",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1198,8 +1198,8 @@
       "borte": "Hasle-Løren",
       "arena": "Furuset Forum",
       "divisjon": "U20 1. divisjon",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 13,
+      "borteMal": 3
     },
     {
       "dato": "2026-11-28",
@@ -1208,8 +1208,8 @@
       "borte": "Lillehammer Ishockeyklubb Elite",
       "arena": "Nordkraft Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 2
     },
     {
       "dato": "2026-11-28",
@@ -1218,8 +1218,8 @@
       "borte": "Nidaros Ishockeyklubb",
       "arena": "CC-Amfi",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 1
     },
     {
       "dato": "2026-11-28",
