@@ -1,5 +1,5 @@
 {
-  "oppdatert": "28.11.2026, 19:38",
+  "oppdatert": "29.11.2026, 01:12",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1228,8 +1228,8 @@
       "borte": "Hasle-Løren Elite",
       "arena": "Åsane Arena",
       "divisjon": "2. divisjon menn",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 8,
+      "borteMal": 4
     },
     {
       "dato": "2026-11-28",
@@ -1238,8 +1238,8 @@
       "borte": "Ringerike IHK",
       "arena": "DNB Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 3
     },
     {
       "dato": "2026-11-28",
@@ -1248,8 +1248,8 @@
       "borte": "IF Frisk Asker Hockey",
       "arena": "Jordal Amfi",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 1,
+      "borteMal": 2
     },
     {
       "dato": "2026-11-29",
