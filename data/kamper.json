@@ -1,5 +1,5 @@
 {
-  "oppdatert": "29.11.2026, 08:48",
+  "oppdatert": "29.11.2026, 17:40",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1258,8 +1258,8 @@
       "borte": "Hasle-Løren Elite",
       "arena": "Åsane Arena",
       "divisjon": "2. divisjon menn",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 7,
+      "borteMal": 3
     },
     {
       "dato": "2026-11-29",
@@ -1268,8 +1268,8 @@
       "borte": "Ringerike Ishockeyklubb",
       "arena": "Løren hallen",
       "divisjon": "5. divisjon menn",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 9,
+      "borteMal": 4
     },
     {
       "dato": "2026-12-01",
