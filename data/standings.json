@@ -1,5 +1,5 @@
 {
-  "oppdatert": "30.11.2026, 16:56",
+  "oppdatert": "01.12.2026, 07:25",
   "tabeller": [
     {
       "navn": "U14B",
@@ -225,10 +225,10 @@
           "lag": "Skien",
           "logo": "data/logoer/600446.png",
           "gp": 8,
-          "pts": 12,
-          "gf": 48,
-          "ga": 16,
-          "diff": 32
+          "pts": 13,
+          "gf": 63,
+          "ga": 19,
+          "diff": 44
         },
         {
           "plass": 3,
@@ -272,16 +272,6 @@
         },
         {
           "plass": 7,
-          "lag": "Tromsø",
-          "logo": "data/logoer/860122.png",
-          "gp": 8,
-          "pts": 3,
-          "gf": 13,
-          "ga": 63,
-          "diff": -50
-        },
-        {
-          "plass": 8,
           "lag": "Nes",
           "logo": "data/logoer/20599.png",
           "gp": 8,
@@ -289,6 +279,16 @@
           "gf": 20,
           "ga": 67,
           "diff": -47
+        },
+        {
+          "plass": 8,
+          "lag": "Tromsø",
+          "logo": "data/logoer/860122.png",
+          "gp": 8,
+          "pts": 2,
+          "gf": 16,
+          "ga": 78,
+          "diff": -62
         },
         {
           "plass": 9,
