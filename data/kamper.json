@@ -1,5 +1,5 @@
 {
-  "oppdatert": "01.12.2026, 07:25",
+  "oppdatert": "02.12.2026, 04:18",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1278,8 +1278,8 @@
       "borte": "Frisk Asker/Jutul 2",
       "arena": "Løren hallen",
       "divisjon": "U15C",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 7,
+      "borteMal": 5
     },
     {
       "dato": "2026-12-03",

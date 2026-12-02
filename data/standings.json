@@ -1,5 +1,5 @@
 {
-  "oppdatert": "01.12.2026, 07:25",
+  "oppdatert": "02.12.2026, 04:18",
   "tabeller": [
     {
       "navn": "U14B",
@@ -232,6 +232,16 @@
         },
         {
           "plass": 3,
+          "lag": "Hasle-Løren",
+          "logo": "data/logoer/600633.jpg",
+          "gp": 9,
+          "pts": 11,
+          "gf": 53,
+          "ga": 45,
+          "diff": 8
+        },
+        {
+          "plass": 4,
           "lag": "Sparta Sarp 2",
           "logo": "data/logoer/826221.png",
           "gp": 6,
@@ -239,16 +249,6 @@
           "gf": 38,
           "ga": 16,
           "diff": 22
-        },
-        {
-          "plass": 4,
-          "lag": "Hasle-Løren",
-          "logo": "data/logoer/600633.jpg",
-          "gp": 8,
-          "pts": 9,
-          "gf": 46,
-          "ga": 40,
-          "diff": 6
         },
         {
           "plass": 5,
@@ -264,11 +264,11 @@
           "plass": 6,
           "lag": "Frisk Asker/Jutul 2",
           "logo": "data/logoer/910033.png",
-          "gp": 10,
+          "gp": 11,
           "pts": 6,
-          "gf": 35,
-          "ga": 40,
-          "diff": -5
+          "gf": 40,
+          "ga": 47,
+          "diff": -7
         },
         {
           "plass": 7,
@@ -311,11 +311,11 @@
           "plass": 1,
           "lag": "Furuset",
           "logo": "data/logoer/966263.png",
-          "gp": 10,
-          "pts": 13,
-          "gf": 72,
-          "ga": 33,
-          "diff": 39
+          "gp": 11,
+          "pts": 15,
+          "gf": 85,
+          "ga": 34,
+          "diff": 51
         },
         {
           "plass": 2,
@@ -331,11 +331,11 @@
           "plass": 3,
           "lag": "Comet Halden",
           "logo": "data/logoer/619776.png",
-          "gp": 9,
+          "gp": 10,
           "pts": 10,
-          "gf": 31,
-          "ga": 41,
-          "diff": -10
+          "gf": 32,
+          "ga": 54,
+          "diff": -22
         },
         {
           "plass": 4,
