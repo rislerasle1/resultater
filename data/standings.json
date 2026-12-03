@@ -1,5 +1,5 @@
 {
-  "oppdatert": "02.12.2026, 04:18",
+  "oppdatert": "03.12.2026, 03:52",
   "tabeller": [
     {
       "navn": "U14B",
@@ -339,23 +339,23 @@
         },
         {
           "plass": 4,
-          "lag": "Skedsmo",
-          "logo": "data/logoer/1010498.jpg",
-          "gp": 9,
-          "pts": 7,
-          "gf": 32,
-          "ga": 52,
-          "diff": -20
+          "lag": "Jar/Holmen",
+          "logo": "data/logoer/20094.png",
+          "gp": 11,
+          "pts": 8,
+          "gf": 34,
+          "ga": 50,
+          "diff": -16
         },
         {
           "plass": 5,
-          "lag": "Jar/Holmen",
-          "logo": "data/logoer/20094.png",
+          "lag": "Skedsmo",
+          "logo": "data/logoer/1010498.jpg",
           "gp": 10,
-          "pts": 6,
-          "gf": 29,
-          "ga": 46,
-          "diff": -17
+          "pts": 7,
+          "gf": 36,
+          "ga": 57,
+          "diff": -21
         }
       ]
     },
@@ -463,6 +463,16 @@
         },
         {
           "plass": 3,
+          "lag": "Gamle Oslo",
+          "logo": "data/logoer/21324.png",
+          "gp": 4,
+          "pts": 6,
+          "gf": 26,
+          "ga": 10,
+          "diff": 16
+        },
+        {
+          "plass": 4,
           "lag": "Bøler",
           "logo": "data/logoer/707568.png",
           "gp": 4,
@@ -472,7 +482,7 @@
           "diff": 7
         },
         {
-          "plass": 4,
+          "plass": 5,
           "lag": "Ringerike 2",
           "logo": "data/logoer/22629.png",
           "gp": 3,
@@ -480,16 +490,6 @@
           "gf": 15,
           "ga": 14,
           "diff": 1
-        },
-        {
-          "plass": 5,
-          "lag": "Gamle Oslo",
-          "logo": "data/logoer/21324.png",
-          "gp": 3,
-          "pts": 4,
-          "gf": 12,
-          "ga": 7,
-          "diff": 5
         },
         {
           "plass": 6,
@@ -565,11 +565,11 @@
           "plass": 13,
           "lag": "Nesøya 2",
           "logo": "data/logoer/825391.jpg",
-          "gp": 4,
+          "gp": 5,
           "pts": 0,
-          "gf": 11,
-          "ga": 28,
-          "diff": -17
+          "gf": 14,
+          "ga": 42,
+          "diff": -28
         }
       ]
     },
