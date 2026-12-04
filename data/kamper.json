@@ -1,5 +1,5 @@
 {
-  "oppdatert": "03.12.2026, 03:52",
+  "oppdatert": "04.12.2026, 04:51",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1288,8 +1288,8 @@
       "borte": "Storhamar IL Ishockeygruppen Elite",
       "arena": "Eidsiva Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 0
     },
     {
       "dato": "2026-12-03",
@@ -1298,8 +1298,8 @@
       "borte": "Ringerike IHK",
       "arena": "Stjernehallen",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-03",
@@ -1308,8 +1308,8 @@
       "borte": "Narvik Ishockeyklubb",
       "arena": "Jordal Amfi",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 6,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-03",
@@ -1318,8 +1318,8 @@
       "borte": "Nidaros Ishockeyklubb",
       "arena": "Varner Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 3,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-05",
