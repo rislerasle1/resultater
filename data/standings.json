@@ -1,5 +1,5 @@
 {
-  "oppdatert": "05.12.2026, 13:23",
+  "oppdatert": "05.12.2026, 21:46",
   "tabeller": [
     {
       "navn": "U14B",
@@ -8,6 +8,16 @@
       "lag": [
         {
           "plass": 1,
+          "lag": "Tønsberg",
+          "logo": "data/logoer/1011252.jpg",
+          "gp": 8,
+          "pts": 16,
+          "gf": 31,
+          "ga": 20,
+          "diff": 11
+        },
+        {
+          "plass": 2,
           "lag": "Ringerike",
           "logo": "data/logoer/22629.png",
           "gp": 6,
@@ -17,7 +27,7 @@
           "diff": 23
         },
         {
-          "plass": 2,
+          "plass": 3,
           "lag": "Ullensaker",
           "logo": "data/logoer/860188.jpg",
           "gp": 7,
@@ -25,16 +35,6 @@
           "gf": 45,
           "ga": 33,
           "diff": 12
-        },
-        {
-          "plass": 3,
-          "lag": "Tønsberg",
-          "logo": "data/logoer/1011252.jpg",
-          "gp": 7,
-          "pts": 14,
-          "gf": 27,
-          "ga": 17,
-          "diff": 10
         },
         {
           "plass": 4,
@@ -100,11 +100,11 @@
           "plass": 10,
           "lag": "Stjernen 2",
           "logo": "data/logoer/680196.png",
-          "gp": 7,
+          "gp": 8,
           "pts": 6,
-          "gf": 17,
-          "ga": 43,
-          "diff": -26
+          "gf": 20,
+          "ga": 47,
+          "diff": -27
         }
       ]
     },
@@ -115,6 +115,16 @@
       "lag": [
         {
           "plass": 1,
+          "lag": "Vålerenga",
+          "logo": "data/logoer/21226.png",
+          "gp": 7,
+          "pts": 14,
+          "gf": 59,
+          "ga": 11,
+          "diff": 48
+        },
+        {
+          "plass": 2,
           "lag": "Lillehammer",
           "logo": "data/logoer/1011052.png",
           "gp": 7,
@@ -122,16 +132,6 @@
           "gf": 44,
           "ga": 8,
           "diff": 36
-        },
-        {
-          "plass": 2,
-          "lag": "Frisk Asker",
-          "logo": "data/logoer/20224.png",
-          "gp": 6,
-          "pts": 14,
-          "gf": 27,
-          "ga": 22,
-          "diff": 5
         },
         {
           "plass": 3,
@@ -145,13 +145,13 @@
         },
         {
           "plass": 4,
-          "lag": "Vålerenga",
-          "logo": "data/logoer/21226.png",
+          "lag": "Frisk Asker",
+          "logo": "data/logoer/20224.png",
           "gp": 6,
-          "pts": 12,
-          "gf": 52,
-          "ga": 10,
-          "diff": 42
+          "pts": 14,
+          "gf": 27,
+          "ga": 22,
+          "diff": 5
         },
         {
           "plass": 5,
@@ -177,11 +177,11 @@
           "plass": 7,
           "lag": "Jutul/Jar",
           "logo": "",
-          "gp": 6,
+          "gp": 7,
           "pts": 6,
-          "gf": 19,
-          "ga": 29,
-          "diff": -10
+          "gf": 20,
+          "ga": 36,
+          "diff": -16
         },
         {
           "plass": 8,
@@ -388,11 +388,11 @@
           "plass": 3,
           "lag": "TIF Viking/Bergen",
           "logo": "",
-          "gp": 10,
-          "pts": 14,
-          "gf": 35,
-          "ga": 32,
-          "diff": 3
+          "gp": 11,
+          "pts": 16,
+          "gf": 37,
+          "ga": 33,
+          "diff": 4
         },
         {
           "plass": 4,
@@ -408,11 +408,11 @@
           "plass": 5,
           "lag": "Tønsberg",
           "logo": "data/logoer/1011200.jpg",
-          "gp": 8,
-          "pts": 11,
-          "gf": 24,
-          "ga": 23,
-          "diff": 1
+          "gp": 9,
+          "pts": 12,
+          "gf": 25,
+          "ga": 25,
+          "diff": 0
         },
         {
           "plass": 6,
@@ -582,41 +582,41 @@
           "plass": 1,
           "lag": "Vålerenga Elite",
           "logo": "data/logoer/527810.jpg",
-          "gp": 19,
-          "pts": 48,
-          "gf": 82,
-          "ga": 33,
-          "diff": 49
+          "gp": 20,
+          "pts": 51,
+          "gf": 85,
+          "ga": 34,
+          "diff": 51
         },
         {
           "plass": 2,
           "lag": "Storhamar Elite",
           "logo": "data/logoer/708311.png",
-          "gp": 19,
-          "pts": 40,
-          "gf": 72,
+          "gp": 20,
+          "pts": 43,
+          "gf": 74,
           "ga": 34,
-          "diff": 38
+          "diff": 40
         },
         {
           "plass": 3,
           "lag": "Frisk Asker Elite",
           "logo": "data/logoer/695546.png",
-          "gp": 19,
-          "pts": 38,
-          "gf": 63,
+          "gp": 20,
+          "pts": 41,
+          "gf": 65,
           "ga": 39,
-          "diff": 24
+          "diff": 26
         },
         {
           "plass": 4,
           "lag": "Stavanger Oilers",
           "logo": "data/logoer/220882.png",
-          "gp": 19,
+          "gp": 20,
           "pts": 32,
-          "gf": 53,
-          "ga": 52,
-          "diff": 1
+          "gf": 54,
+          "ga": 55,
+          "diff": -1
         },
         {
           "plass": 5,
@@ -632,41 +632,41 @@
           "plass": 6,
           "lag": "Stjernen Elite",
           "logo": "data/logoer/695363.png",
-          "gp": 19,
+          "gp": 20,
           "pts": 25,
           "gf": 56,
-          "ga": 59,
-          "diff": -3
+          "ga": 61,
+          "diff": -5
         },
         {
           "plass": 7,
           "lag": "Narvik",
           "logo": "data/logoer/27416.png",
-          "gp": 20,
+          "gp": 21,
           "pts": 20,
           "gf": 45,
-          "ga": 72,
-          "diff": -27
+          "ga": 74,
+          "diff": -29
         },
         {
           "plass": 8,
           "lag": "Ringerike",
           "logo": "data/logoer/22629.png",
-          "gp": 20,
-          "pts": 15,
-          "gf": 37,
-          "ga": 80,
-          "diff": -43
+          "gp": 21,
+          "pts": 16,
+          "gf": 39,
+          "ga": 83,
+          "diff": -44
         },
         {
           "plass": 9,
           "lag": "Lillehammer Elite",
           "logo": "data/logoer/852911.png",
-          "gp": 20,
-          "pts": 10,
-          "gf": 40,
-          "ga": 79,
-          "diff": -39
+          "gp": 21,
+          "pts": 12,
+          "gf": 43,
+          "ga": 81,
+          "diff": -38
         },
         {
           "plass": 10,

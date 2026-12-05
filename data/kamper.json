@@ -1,5 +1,5 @@
 {
-  "oppdatert": "05.12.2026, 13:23",
+  "oppdatert": "05.12.2026, 21:46",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1328,8 +1328,8 @@
       "borte": "Lillehammer Ishockeyklubb Elite",
       "arena": "Schjongshallen",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 3
     },
     {
       "dato": "2026-12-05",
@@ -1338,8 +1338,8 @@
       "borte": "Stjernen Hockey Fredrikstad Elite",
       "arena": "CC-Amfi",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 0
     },
     {
       "dato": "2026-12-05",
@@ -1348,8 +1348,8 @@
       "borte": "Narvik Ishockeyklubb",
       "arena": "Varner Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 0
     },
     {
       "dato": "2026-12-05",
@@ -1358,8 +1358,8 @@
       "borte": "Vålerenga Ishockey Elite",
       "arena": "DNB Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 1,
+      "borteMal": 3
     },
     {
       "dato": "2026-12-06",
