@@ -1,5 +1,5 @@
 {
-  "oppdatert": "05.12.2026, 04:16",
+  "oppdatert": "05.12.2026, 13:23",
   "tabeller": [
     {
       "navn": "U14B",
@@ -40,11 +40,11 @@
           "plass": 4,
           "lag": "Kongsvinger",
           "logo": "data/logoer/600681.png",
-          "gp": 5,
+          "gp": 6,
           "pts": 13,
-          "gf": 24,
-          "ga": 6,
-          "diff": 18
+          "gf": 26,
+          "ga": 12,
+          "diff": 14
         },
         {
           "plass": 5,
@@ -78,6 +78,16 @@
         },
         {
           "plass": 8,
+          "lag": "Storhamar",
+          "logo": "data/logoer/222143.png",
+          "gp": 7,
+          "pts": 8,
+          "gf": 40,
+          "ga": 24,
+          "diff": 16
+        },
+        {
+          "plass": 9,
           "lag": "Ski",
           "logo": "data/logoer/92751.png",
           "gp": 7,
@@ -87,7 +97,7 @@
           "diff": -31
         },
         {
-          "plass": 9,
+          "plass": 10,
           "lag": "Stjernen 2",
           "logo": "data/logoer/680196.png",
           "gp": 7,
@@ -95,16 +105,6 @@
           "gf": 17,
           "ga": 43,
           "diff": -26
-        },
-        {
-          "plass": 10,
-          "lag": "Storhamar",
-          "logo": "data/logoer/222143.png",
-          "gp": 6,
-          "pts": 6,
-          "gf": 34,
-          "ga": 22,
-          "diff": 12
         }
       ]
     },
@@ -407,7 +407,7 @@
         {
           "plass": 5,
           "lag": "Tønsberg",
-          "logo": "data/logoer/708854.png",
+          "logo": "data/logoer/1011200.jpg",
           "gp": 8,
           "pts": 11,
           "gf": 24,
