@@ -1,5 +1,5 @@
 {
-  "oppdatert": "05.12.2026, 21:46",
+  "oppdatert": "06.12.2026, 03:00",
   "tabeller": [
     {
       "navn": "U14B",
@@ -232,6 +232,16 @@
         },
         {
           "plass": 3,
+          "lag": "Sparta Sarp 2",
+          "logo": "data/logoer/826221.png",
+          "gp": 7,
+          "pts": 12,
+          "gf": 44,
+          "ga": 18,
+          "diff": 26
+        },
+        {
+          "plass": 4,
           "lag": "Hasle-Løren",
           "logo": "data/logoer/600633.jpg",
           "gp": 9,
@@ -241,24 +251,14 @@
           "diff": 8
         },
         {
-          "plass": 4,
-          "lag": "Sparta Sarp 2",
-          "logo": "data/logoer/826221.png",
-          "gp": 6,
-          "pts": 10,
-          "gf": 38,
-          "ga": 16,
-          "diff": 22
-        },
-        {
           "plass": 5,
           "lag": "Kristiansand/Idda",
           "logo": "data/logoer/23868.png",
-          "gp": 7,
+          "gp": 8,
           "pts": 7,
-          "gf": 25,
-          "ga": 22,
-          "diff": 3
+          "gf": 27,
+          "ga": 28,
+          "diff": -1
         },
         {
           "plass": 6,
