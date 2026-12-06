@@ -1,5 +1,5 @@
 {
-  "oppdatert": "06.12.2026, 11:40",
+  "oppdatert": "06.12.2026, 20:00",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1368,8 +1368,8 @@
       "borte": "Hasle-Løren",
       "arena": "Jarhallen",
       "divisjon": "U20 1. divisjon",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 3
     },
     {
       "dato": "2026-12-06",
@@ -1388,8 +1388,8 @@
       "borte": "Hasle/Løren IL - Ishockey",
       "arena": "Bærum Ishall",
       "divisjon": "5. divisjon menn",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 3,
+      "borteMal": 8
     },
     {
       "dato": "2026-12-08",
