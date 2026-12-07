@@ -1,5 +1,5 @@
 {
-  "oppdatert": "06.12.2026, 20:00",
+  "oppdatert": "07.12.2026, 02:22",
   "tabeller": [
     {
       "navn": "U14B",
@@ -368,11 +368,11 @@
           "plass": 1,
           "lag": "IHK Sparta Sarp",
           "logo": "data/logoer/19580.png",
-          "gp": 11,
-          "pts": 30,
-          "gf": 65,
-          "ga": 15,
-          "diff": 50
+          "gp": 12,
+          "pts": 33,
+          "gf": 77,
+          "ga": 16,
+          "diff": 61
         },
         {
           "plass": 2,
@@ -428,11 +428,11 @@
           "plass": 7,
           "lag": "Furuset",
           "logo": "data/logoer/188173.png",
-          "gp": 9,
+          "gp": 10,
           "pts": 2,
-          "gf": 18,
-          "ga": 54,
-          "diff": -36
+          "gf": 19,
+          "ga": 66,
+          "diff": -47
         }
       ]
     },
@@ -485,11 +485,11 @@
           "plass": 5,
           "lag": "Ringerike 2",
           "logo": "data/logoer/22629.png",
-          "gp": 3,
-          "pts": 4,
-          "gf": 15,
-          "ga": 14,
-          "diff": 1
+          "gp": 4,
+          "pts": 6,
+          "gf": 22,
+          "ga": 20,
+          "diff": 2
         },
         {
           "plass": 6,
@@ -503,6 +503,16 @@
         },
         {
           "plass": 7,
+          "lag": "Stange Sportsklubb",
+          "logo": "data/logoer/1031676.png",
+          "gp": 4,
+          "pts": 4,
+          "gf": 16,
+          "ga": 16,
+          "diff": 0
+        },
+        {
+          "plass": 8,
           "lag": "Aker",
           "logo": "data/logoer/21345.png",
           "gp": 4,
@@ -512,7 +522,7 @@
           "diff": -1
         },
         {
-          "plass": 8,
+          "plass": 9,
           "lag": "Jutul",
           "logo": "data/logoer/189999.png",
           "gp": 5,
@@ -522,7 +532,7 @@
           "diff": -20
         },
         {
-          "plass": 9,
+          "plass": 10,
           "lag": "Jordal",
           "logo": "data/logoer/21269.png",
           "gp": 3,
@@ -532,34 +542,24 @@
           "diff": 1
         },
         {
-          "plass": 10,
-          "lag": "Stange Sportsklubb",
-          "logo": "data/logoer/1031676.png",
-          "gp": 3,
-          "pts": 2,
-          "gf": 5,
-          "ga": 11,
-          "diff": -6
-        },
-        {
           "plass": 11,
           "lag": "Tønsberg 2",
           "logo": "data/logoer/708854.png",
-          "gp": 4,
+          "gp": 5,
           "pts": 2,
-          "gf": 11,
-          "ga": 21,
-          "diff": -10
+          "gf": 16,
+          "ga": 32,
+          "diff": -16
         },
         {
           "plass": 12,
           "lag": "Grüner 3",
           "logo": "data/logoer/720861.jpg",
-          "gp": 4,
+          "gp": 5,
           "pts": 2,
-          "gf": 16,
-          "ga": 21,
-          "diff": -5
+          "gf": 22,
+          "ga": 28,
+          "diff": -6
         },
         {
           "plass": 13,
