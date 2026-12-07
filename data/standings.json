@@ -1,5 +1,5 @@
 {
-  "oppdatert": "07.12.2026, 11:11",
+  "oppdatert": "08.12.2026, 00:56",
   "tabeller": [
     {
       "navn": "U14B",
@@ -125,13 +125,13 @@
         },
         {
           "plass": 2,
-          "lag": "Vålerenga",
-          "logo": "data/logoer/21226.png",
+          "lag": "Frisk Asker",
+          "logo": "data/logoer/20224.png",
           "gp": 7,
-          "pts": 14,
-          "gf": 59,
-          "ga": 11,
-          "diff": 48
+          "pts": 16,
+          "gf": 33,
+          "ga": 25,
+          "diff": 8
         },
         {
           "plass": 3,
@@ -145,13 +145,13 @@
         },
         {
           "plass": 4,
-          "lag": "Frisk Asker",
-          "logo": "data/logoer/20224.png",
-          "gp": 6,
+          "lag": "Vålerenga",
+          "logo": "data/logoer/21226.png",
+          "gp": 7,
           "pts": 14,
-          "gf": 27,
-          "ga": 22,
-          "diff": 5
+          "gf": 59,
+          "ga": 11,
+          "diff": 48
         },
         {
           "plass": 5,
@@ -187,11 +187,11 @@
           "plass": 8,
           "lag": "Hasle-Løren",
           "logo": "data/logoer/1029140.png",
-          "gp": 6,
+          "gp": 7,
           "pts": 6,
-          "gf": 19,
-          "ga": 37,
-          "diff": -18
+          "gf": 22,
+          "ga": 43,
+          "diff": -21
         },
         {
           "plass": 9,
@@ -323,9 +323,9 @@
           "logo": "data/logoer/982477.jpg",
           "gp": 11,
           "pts": 14,
-          "gf": 60,
-          "ga": 51,
-          "diff": 9
+          "gf": 62,
+          "ga": 52,
+          "diff": 10
         },
         {
           "plass": 3,
@@ -353,9 +353,9 @@
           "logo": "data/logoer/20094.png",
           "gp": 12,
           "pts": 8,
-          "gf": 36,
-          "ga": 53,
-          "diff": -17
+          "gf": 37,
+          "ga": 55,
+          "diff": -18
         }
       ]
     },
