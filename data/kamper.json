@@ -1,5 +1,5 @@
 {
-  "oppdatert": "08.12.2026, 10:45",
+  "oppdatert": "08.12.2026, 22:41",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1398,8 +1398,8 @@
       "borte": "Ishockeyklubben Comet Halden",
       "arena": "Løren hallen",
       "divisjon": "U20 1. divisjon",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 9,
+      "borteMal": 5
     },
     {
       "dato": "2026-12-09",

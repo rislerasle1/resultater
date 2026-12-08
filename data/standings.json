@@ -1,5 +1,5 @@
 {
-  "oppdatert": "08.12.2026, 10:45",
+  "oppdatert": "08.12.2026, 22:41",
   "tabeller": [
     {
       "navn": "U14B",
@@ -309,6 +309,16 @@
       "lag": [
         {
           "plass": 1,
+          "lag": "Hasle-Løren",
+          "logo": "data/logoer/982477.jpg",
+          "gp": 12,
+          "pts": 16,
+          "gf": 71,
+          "ga": 57,
+          "diff": 14
+        },
+        {
+          "plass": 2,
           "lag": "Furuset",
           "logo": "data/logoer/966263.png",
           "gp": 11,
@@ -318,24 +328,14 @@
           "diff": 51
         },
         {
-          "plass": 2,
-          "lag": "Hasle-Løren",
-          "logo": "data/logoer/982477.jpg",
-          "gp": 11,
-          "pts": 14,
-          "gf": 62,
-          "ga": 52,
-          "diff": 10
-        },
-        {
           "plass": 3,
           "lag": "Comet Halden",
           "logo": "data/logoer/619776.png",
-          "gp": 11,
+          "gp": 12,
           "pts": 10,
-          "gf": 38,
-          "ga": 61,
-          "diff": -23
+          "gf": 43,
+          "ga": 70,
+          "diff": -27
         },
         {
           "plass": 4,
