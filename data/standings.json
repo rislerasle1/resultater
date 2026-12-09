@@ -1,5 +1,5 @@
 {
-  "oppdatert": "09.12.2026, 07:21",
+  "oppdatert": "09.12.2026, 22:29",
   "tabeller": [
     {
       "navn": "U14B",
@@ -135,6 +135,16 @@
         },
         {
           "plass": 3,
+          "lag": "Vålerenga",
+          "logo": "data/logoer/21226.png",
+          "gp": 7,
+          "pts": 15,
+          "gf": 59,
+          "ga": 11,
+          "diff": 48
+        },
+        {
+          "plass": 4,
           "lag": "Furuset",
           "logo": "data/logoer/21388.png",
           "gp": 6,
@@ -144,17 +154,17 @@
           "diff": 19
         },
         {
-          "plass": 4,
-          "lag": "Vålerenga",
-          "logo": "data/logoer/21226.png",
+          "plass": 5,
+          "lag": "Ski",
+          "logo": "data/logoer/92751.png",
           "gp": 7,
-          "pts": 14,
-          "gf": 59,
-          "ga": 11,
-          "diff": 48
+          "pts": 9,
+          "gf": 15,
+          "ga": 52,
+          "diff": -37
         },
         {
-          "plass": 5,
+          "plass": 6,
           "lag": "Storhamar/Ullensaker",
           "logo": "data/logoer/222143.png",
           "gp": 7,
@@ -162,16 +172,6 @@
           "gf": 25,
           "ga": 22,
           "diff": 3
-        },
-        {
-          "plass": 6,
-          "lag": "Ski",
-          "logo": "data/logoer/92751.png",
-          "gp": 7,
-          "pts": 8,
-          "gf": 15,
-          "ga": 52,
-          "diff": -37
         },
         {
           "plass": 7,
@@ -309,6 +309,16 @@
       "lag": [
         {
           "plass": 1,
+          "lag": "Furuset",
+          "logo": "data/logoer/966263.png",
+          "gp": 12,
+          "pts": 17,
+          "gf": 91,
+          "ga": 37,
+          "diff": 54
+        },
+        {
+          "plass": 2,
           "lag": "Hasle-Løren",
           "logo": "data/logoer/982477.jpg",
           "gp": 12,
@@ -316,16 +326,6 @@
           "gf": 71,
           "ga": 57,
           "diff": 14
-        },
-        {
-          "plass": 2,
-          "lag": "Furuset",
-          "logo": "data/logoer/966263.png",
-          "gp": 11,
-          "pts": 15,
-          "gf": 85,
-          "ga": 34,
-          "diff": 51
         },
         {
           "plass": 3,
@@ -341,11 +341,11 @@
           "plass": 4,
           "lag": "Skedsmo",
           "logo": "data/logoer/1010498.jpg",
-          "gp": 11,
+          "gp": 12,
           "pts": 9,
-          "gf": 43,
-          "ga": 63,
-          "diff": -20
+          "gf": 46,
+          "ga": 69,
+          "diff": -23
         },
         {
           "plass": 5,
@@ -445,20 +445,20 @@
           "plass": 1,
           "lag": "Hasle/Løren 2",
           "logo": "",
-          "gp": 5,
-          "pts": 10,
-          "gf": 33,
-          "ga": 13,
+          "gp": 6,
+          "pts": 11,
+          "gf": 35,
+          "ga": 15,
           "diff": 20
         },
         {
           "plass": 2,
           "lag": "Ullensaker",
           "logo": "data/logoer/741937.png",
-          "gp": 5,
-          "pts": 10,
-          "gf": 23,
-          "ga": 6,
+          "gp": 6,
+          "pts": 11,
+          "gf": 25,
+          "ga": 8,
           "diff": 17
         },
         {
