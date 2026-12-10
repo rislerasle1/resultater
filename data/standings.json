@@ -1,5 +1,5 @@
 {
-  "oppdatert": "09.12.2026, 22:29",
+  "oppdatert": "10.12.2026, 10:54",
   "tabeller": [
     {
       "navn": "U14B",
@@ -503,6 +503,16 @@
         },
         {
           "plass": 7,
+          "lag": "Jordal",
+          "logo": "data/logoer/21269.png",
+          "gp": 4,
+          "pts": 4,
+          "gf": 17,
+          "ga": 13,
+          "diff": 4
+        },
+        {
+          "plass": 8,
           "lag": "Stange Sportsklubb",
           "logo": "data/logoer/1031676.png",
           "gp": 4,
@@ -512,7 +522,7 @@
           "diff": 0
         },
         {
-          "plass": 8,
+          "plass": 9,
           "lag": "Aker",
           "logo": "data/logoer/21345.png",
           "gp": 4,
@@ -522,37 +532,17 @@
           "diff": -1
         },
         {
-          "plass": 9,
+          "plass": 10,
           "lag": "Jutul",
           "logo": "data/logoer/189999.png",
-          "gp": 5,
+          "gp": 6,
           "pts": 3,
-          "gf": 14,
-          "ga": 34,
-          "diff": -20
-        },
-        {
-          "plass": 10,
-          "lag": "Jordal",
-          "logo": "data/logoer/21269.png",
-          "gp": 3,
-          "pts": 2,
-          "gf": 11,
-          "ga": 10,
-          "diff": 1
+          "gf": 17,
+          "ga": 40,
+          "diff": -23
         },
         {
           "plass": 11,
-          "lag": "Tønsberg 2",
-          "logo": "data/logoer/708854.png",
-          "gp": 5,
-          "pts": 2,
-          "gf": 16,
-          "ga": 32,
-          "diff": -16
-        },
-        {
-          "plass": 12,
           "lag": "Grüner 3",
           "logo": "data/logoer/720861.jpg",
           "gp": 5,
@@ -560,6 +550,16 @@
           "gf": 22,
           "ga": 28,
           "diff": -6
+        },
+        {
+          "plass": 12,
+          "lag": "Tønsberg 2",
+          "logo": "data/logoer/708854.png",
+          "gp": 5,
+          "pts": 2,
+          "gf": 16,
+          "ga": 32,
+          "diff": -16
         },
         {
           "plass": 13,
