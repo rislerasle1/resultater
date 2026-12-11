@@ -1,5 +1,5 @@
 {
-  "oppdatert": "10.12.2026, 10:54",
+  "oppdatert": "11.12.2026, 03:59",
   "tabeller": [
     {
       "navn": "U14B",
@@ -11,7 +11,7 @@
           "lag": "Tønsberg",
           "logo": "data/logoer/1011252.jpg",
           "gp": 9,
-          "pts": 16,
+          "pts": 18,
           "gf": 33,
           "ga": 24,
           "diff": 9
@@ -51,7 +51,7 @@
           "lag": "Furuset/Lørenskog 2",
           "logo": "data/logoer/600615.png",
           "gp": 8,
-          "pts": 12,
+          "pts": 13,
           "gf": 14,
           "ga": 56,
           "diff": -42
