@@ -1,5 +1,5 @@
 {
-  "oppdatert": "13.12.2026, 03:09",
+  "oppdatert": "13.12.2026, 17:23",
   "tabeller": [
     {
       "navn": "U14B",
@@ -28,63 +28,63 @@
         },
         {
           "plass": 3,
-          "lag": "Ullensaker",
-          "logo": "data/logoer/860188.jpg",
+          "lag": "Kongsvinger",
+          "logo": "data/logoer/600681.png",
           "gp": 8,
-          "pts": 15,
-          "gf": 48,
-          "ga": 38,
-          "diff": 10
+          "pts": 16,
+          "gf": 35,
+          "ga": 18,
+          "diff": 17
         },
         {
           "plass": 4,
-          "lag": "Kongsvinger",
-          "logo": "data/logoer/600681.png",
-          "gp": 7,
-          "pts": 14,
-          "gf": 30,
-          "ga": 16,
-          "diff": 14
+          "lag": "Ullensaker",
+          "logo": "data/logoer/860188.jpg",
+          "gp": 9,
+          "pts": 15,
+          "gf": 50,
+          "ga": 43,
+          "diff": 7
         },
         {
           "plass": 5,
-          "lag": "Furuset/Lørenskog 2",
-          "logo": "data/logoer/600615.png",
-          "gp": 8,
-          "pts": 13,
-          "gf": 14,
-          "ga": 56,
-          "diff": -42
+          "lag": "Comet",
+          "logo": "data/logoer/619776.png",
+          "gp": 9,
+          "pts": 14,
+          "gf": 54,
+          "ga": 25,
+          "diff": 29
         },
         {
           "plass": 6,
-          "lag": "Comet",
-          "logo": "data/logoer/619776.png",
-          "gp": 8,
-          "pts": 12,
-          "gf": 50,
-          "ga": 23,
-          "diff": 27
+          "lag": "Hasle Løren",
+          "logo": "data/logoer/600632.png",
+          "gp": 9,
+          "pts": 13,
+          "gf": 47,
+          "ga": 47,
+          "diff": 0
         },
         {
           "plass": 7,
-          "lag": "Hasle Løren",
-          "logo": "data/logoer/600632.png",
-          "gp": 8,
-          "pts": 11,
-          "gf": 36,
-          "ga": 45,
-          "diff": -9
+          "lag": "Furuset/Lørenskog 2",
+          "logo": "data/logoer/600615.png",
+          "gp": 9,
+          "pts": 13,
+          "gf": 16,
+          "ga": 67,
+          "diff": -51
         },
         {
           "plass": 8,
           "lag": "Storhamar",
           "logo": "data/logoer/222143.png",
-          "gp": 8,
+          "gp": 9,
           "pts": 9,
-          "gf": 43,
-          "ga": 27,
-          "diff": 16
+          "gf": 45,
+          "ga": 31,
+          "diff": 14
         },
         {
           "plass": 9,
@@ -115,26 +115,36 @@
       "lag": [
         {
           "plass": 1,
-          "lag": "Vålerenga",
-          "logo": "data/logoer/21226.png",
-          "gp": 8,
-          "pts": 17,
-          "gf": 75,
-          "ga": 13,
-          "diff": 62
+          "lag": "Frisk Asker",
+          "logo": "data/logoer/20224.png",
+          "gp": 9,
+          "pts": 18,
+          "gf": 40,
+          "ga": 33,
+          "diff": 7
         },
         {
           "plass": 2,
-          "lag": "Lillehammer",
-          "logo": "data/logoer/1011052.png",
-          "gp": 8,
-          "pts": 16,
-          "gf": 55,
-          "ga": 8,
-          "diff": 47
+          "lag": "Vålerenga",
+          "logo": "data/logoer/21226.png",
+          "gp": 9,
+          "pts": 17,
+          "gf": 78,
+          "ga": 18,
+          "diff": 60
         },
         {
           "plass": 3,
+          "lag": "Lillehammer",
+          "logo": "data/logoer/1011052.png",
+          "gp": 9,
+          "pts": 16,
+          "gf": 57,
+          "ga": 17,
+          "diff": 40
+        },
+        {
+          "plass": 4,
           "lag": "Furuset",
           "logo": "data/logoer/21388.png",
           "gp": 7,
@@ -144,24 +154,14 @@
           "diff": 22
         },
         {
-          "plass": 4,
-          "lag": "Frisk Asker",
-          "logo": "data/logoer/20224.png",
-          "gp": 8,
-          "pts": 16,
-          "gf": 35,
-          "ga": 30,
-          "diff": 5
-        },
-        {
           "plass": 5,
           "lag": "Ski",
           "logo": "data/logoer/92751.png",
-          "gp": 8,
+          "gp": 9,
           "pts": 11,
-          "gf": 24,
-          "ga": 52,
-          "diff": -28
+          "gf": 25,
+          "ga": 59,
+          "diff": -34
         },
         {
           "plass": 6,
@@ -177,21 +177,21 @@
           "plass": 7,
           "lag": "Jutul/Jar",
           "logo": "",
-          "gp": 8,
-          "pts": 6,
-          "gf": 23,
-          "ga": 41,
-          "diff": -18
+          "gp": 9,
+          "pts": 8,
+          "gf": 32,
+          "ga": 43,
+          "diff": -11
         },
         {
           "plass": 8,
           "lag": "Hasle-Løren",
           "logo": "data/logoer/1029140.png",
-          "gp": 8,
-          "pts": 6,
-          "gf": 24,
-          "ga": 59,
-          "diff": -35
+          "gp": 9,
+          "pts": 8,
+          "gf": 31,
+          "ga": 60,
+          "diff": -29
         },
         {
           "plass": 9,
@@ -368,11 +368,11 @@
           "plass": 1,
           "lag": "IHK Sparta Sarp",
           "logo": "data/logoer/19580.png",
-          "gp": 13,
-          "pts": 36,
-          "gf": 79,
+          "gp": 14,
+          "pts": 39,
+          "gf": 82,
           "ga": 17,
-          "diff": 62
+          "diff": 65
         },
         {
           "plass": 2,
@@ -386,22 +386,22 @@
         },
         {
           "plass": 3,
-          "lag": "TIF Viking/Bergen",
-          "logo": "",
-          "gp": 13,
+          "lag": "Rosenborg",
+          "logo": "data/logoer/26600.png",
+          "gp": 11,
           "pts": 19,
-          "gf": 45,
-          "ga": 35,
+          "gf": 44,
+          "ga": 34,
           "diff": 10
         },
         {
           "plass": 4,
-          "lag": "Rosenborg",
-          "logo": "data/logoer/26600.png",
-          "gp": 10,
-          "pts": 16,
-          "gf": 41,
-          "ga": 34,
+          "lag": "TIF Viking/Bergen",
+          "logo": "",
+          "gp": 14,
+          "pts": 19,
+          "gf": 45,
+          "ga": 38,
           "diff": 7
         },
         {
@@ -418,11 +418,11 @@
           "plass": 6,
           "lag": "Hasle-Løren Elite",
           "logo": "data/logoer/818491.png",
-          "gp": 10,
+          "gp": 11,
           "pts": 5,
           "gf": 18,
-          "ga": 63,
-          "diff": -45
+          "ga": 66,
+          "diff": -48
         },
         {
           "plass": 7,

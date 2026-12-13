@@ -1,5 +1,5 @@
 {
-  "oppdatert": "13.12.2026, 03:09",
+  "oppdatert": "13.12.2026, 17:23",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1448,8 +1448,8 @@
       "borte": "Hasle-Løren Elite",
       "arena": "Leangen Arena",
       "divisjon": "2. divisjon menn",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 3,
+      "borteMal": 0
     },
     {
       "dato": "2026-12-13",
@@ -1458,8 +1458,8 @@
       "borte": "Furuset/Lørenskog 2",
       "arena": "Løren hallen",
       "divisjon": "U14B",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 11,
+      "borteMal": 2
     },
     {
       "dato": "2026-12-13",
@@ -1478,8 +1478,8 @@
       "borte": "Ski IL Ishockey",
       "arena": "Løren hallen",
       "divisjon": "JU14",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 7,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-17",
