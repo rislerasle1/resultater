@@ -1,5 +1,5 @@
 {
-  "oppdatert": "12.12.2026, 11:14",
+  "oppdatert": "13.12.2026, 03:09",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1418,8 +1418,8 @@
       "borte": "Hasle-Løren",
       "arena": "Ungdomshallen Jordal",
       "divisjon": "JU14",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 16,
+      "borteMal": 2
     },
     {
       "dato": "2026-12-12",
@@ -1428,8 +1428,8 @@
       "borte": "Hasle-Løren IL - Ishockey",
       "arena": "Schjongshallen",
       "divisjon": "U14B",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 12,
+      "borteMal": 4
     },
     {
       "dato": "2026-12-12",
@@ -1438,8 +1438,8 @@
       "borte": "Hasle-Løren Elite",
       "arena": "Leangen Arena",
       "divisjon": "2. divisjon menn",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 6,
+      "borteMal": 0
     },
     {
       "dato": "2026-12-13",
