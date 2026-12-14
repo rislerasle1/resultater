@@ -1,5 +1,5 @@
 {
-  "oppdatert": "13.12.2026, 17:23",
+  "oppdatert": "14.12.2026, 07:37",
   "tabeller": [
     {
       "navn": "U14B",
@@ -8,6 +8,16 @@
       "lag": [
         {
           "plass": 1,
+          "lag": "Ringerike",
+          "logo": "data/logoer/22629.png",
+          "gp": 8,
+          "pts": 19,
+          "gf": 57,
+          "ga": 18,
+          "diff": 39
+        },
+        {
+          "plass": 2,
           "lag": "Tønsberg",
           "logo": "data/logoer/1011252.jpg",
           "gp": 9,
@@ -15,16 +25,6 @@
           "gf": 33,
           "ga": 24,
           "diff": 9
-        },
-        {
-          "plass": 2,
-          "lag": "Ringerike",
-          "logo": "data/logoer/22629.png",
-          "gp": 7,
-          "pts": 17,
-          "gf": 49,
-          "ga": 18,
-          "diff": 31
         },
         {
           "plass": 3,
@@ -100,11 +100,11 @@
           "plass": 10,
           "lag": "Ski",
           "logo": "data/logoer/92751.png",
-          "gp": 8,
+          "gp": 9,
           "pts": 8,
           "gf": 18,
-          "ga": 49,
-          "diff": -31
+          "ga": 57,
+          "diff": -39
         }
       ]
     },
@@ -321,11 +321,11 @@
           "plass": 2,
           "lag": "Hasle-Løren",
           "logo": "data/logoer/982477.jpg",
-          "gp": 12,
-          "pts": 16,
-          "gf": 71,
-          "ga": 57,
-          "diff": 14
+          "gp": 13,
+          "pts": 18,
+          "gf": 76,
+          "ga": 59,
+          "diff": 17
         },
         {
           "plass": 3,
@@ -341,11 +341,11 @@
           "plass": 4,
           "lag": "Skedsmo",
           "logo": "data/logoer/1010498.jpg",
-          "gp": 12,
+          "gp": 13,
           "pts": 9,
-          "gf": 46,
-          "ga": 69,
-          "diff": -23
+          "gf": 48,
+          "ga": 74,
+          "diff": -26
         },
         {
           "plass": 5,
@@ -408,11 +408,11 @@
           "plass": 5,
           "lag": "Tønsberg",
           "logo": "data/logoer/1011200.jpg",
-          "gp": 10,
-          "pts": 14,
-          "gf": 30,
-          "ga": 29,
-          "diff": 1
+          "gp": 11,
+          "pts": 17,
+          "gf": 35,
+          "ga": 32,
+          "diff": 3
         },
         {
           "plass": 6,
@@ -428,11 +428,11 @@
           "plass": 7,
           "lag": "Furuset",
           "logo": "data/logoer/188173.png",
-          "gp": 10,
+          "gp": 11,
           "pts": 2,
-          "gf": 19,
-          "ga": 66,
-          "diff": -47
+          "gf": 22,
+          "ga": 71,
+          "diff": -49
         }
       ]
     },
@@ -463,46 +463,56 @@
         },
         {
           "plass": 3,
-          "lag": "Gamle Oslo",
-          "logo": "data/logoer/21324.png",
-          "gp": 4,
-          "pts": 6,
-          "gf": 26,
-          "ga": 10,
-          "diff": 16
+          "lag": "Ringerike 2",
+          "logo": "data/logoer/22629.png",
+          "gp": 5,
+          "pts": 8,
+          "gf": 31,
+          "ga": 21,
+          "diff": 10
         },
         {
           "plass": 4,
-          "lag": "Bøler",
-          "logo": "data/logoer/707568.png",
-          "gp": 4,
+          "lag": "Gamle Oslo",
+          "logo": "data/logoer/21324.png",
+          "gp": 5,
           "pts": 6,
-          "gf": 23,
-          "ga": 16,
-          "diff": 7
+          "gf": 29,
+          "ga": 14,
+          "diff": 15
         },
         {
           "plass": 5,
-          "lag": "Ringerike 2",
-          "logo": "data/logoer/22629.png",
-          "gp": 4,
+          "lag": "Bøler",
+          "logo": "data/logoer/707568.png",
+          "gp": 5,
           "pts": 6,
-          "gf": 22,
-          "ga": 20,
-          "diff": 2
+          "gf": 24,
+          "ga": 25,
+          "diff": -1
         },
         {
           "plass": 6,
           "lag": "Kråkene Moss 2",
           "logo": "data/logoer/609482.png",
+          "gp": 6,
+          "pts": 6,
+          "gf": 31,
+          "ga": 22,
+          "diff": 9
+        },
+        {
+          "plass": 7,
+          "lag": "Stange Sportsklubb",
+          "logo": "data/logoer/1031676.png",
           "gp": 5,
-          "pts": 4,
+          "pts": 6,
           "gf": 27,
           "ga": 19,
           "diff": 8
         },
         {
-          "plass": 7,
+          "plass": 8,
           "lag": "Jordal",
           "logo": "data/logoer/21269.png",
           "gp": 4,
@@ -510,16 +520,6 @@
           "gf": 17,
           "ga": 13,
           "diff": 4
-        },
-        {
-          "plass": 8,
-          "lag": "Stange Sportsklubb",
-          "logo": "data/logoer/1031676.png",
-          "gp": 4,
-          "pts": 4,
-          "gf": 16,
-          "ga": 16,
-          "diff": 0
         },
         {
           "plass": 9,
@@ -565,11 +565,11 @@
           "plass": 13,
           "lag": "Nesøya 2",
           "logo": "data/logoer/825391.jpg",
-          "gp": 5,
+          "gp": 6,
           "pts": 0,
-          "gf": 14,
-          "ga": 42,
-          "diff": -28
+          "gf": 17,
+          "ga": 53,
+          "diff": -36
         }
       ]
     },

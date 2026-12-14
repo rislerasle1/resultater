@@ -1,5 +1,5 @@
 {
-  "oppdatert": "13.12.2026, 17:23",
+  "oppdatert": "14.12.2026, 07:37",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1468,8 +1468,8 @@
       "borte": "Hasle-Løren",
       "arena": "Skedsmo Ishall",
       "divisjon": "U20 1. divisjon",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 5
     },
     {
       "dato": "2026-12-13",
