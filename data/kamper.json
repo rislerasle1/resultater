@@ -1,5 +1,5 @@
 {
-  "oppdatert": "14.12.2026, 07:37",
+  "oppdatert": "15.12.2026, 04:06",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -768,8 +768,8 @@
       "borte": "Hasle-Løren Elite",
       "arena": "Iskanten Ishall",
       "divisjon": "2. divisjon menn",
-      "hjemmeMal": 2,
-      "borteMal": 3
+      "hjemmeMal": 5,
+      "borteMal": 0
     },
     {
       "dato": "2026-10-31",
@@ -789,7 +789,7 @@
       "arena": "Bergenshallen",
       "divisjon": "2. divisjon menn",
       "hjemmeMal": 7,
-      "borteMal": 2
+      "borteMal": 0
     },
     {
       "dato": "2026-11-01",
