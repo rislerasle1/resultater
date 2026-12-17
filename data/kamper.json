@@ -1,5 +1,5 @@
 {
-  "oppdatert": "17.12.2026, 20:29",
+  "oppdatert": "17.12.2026, 23:59",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1488,8 +1488,8 @@
       "borte": "IF Frisk Asker Hockey",
       "arena": "Schjongshallen",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 1,
+      "borteMal": 5
     },
     {
       "dato": "2026-12-17",
@@ -1498,8 +1498,8 @@
       "borte": "Stjernen Hockey Fredrikstad Elite",
       "arena": "DNB Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 6,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-17",
@@ -1508,8 +1508,8 @@
       "borte": "Lillehammer Ishockeyklubb Elite",
       "arena": "Jordal Amfi",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 0
     },
     {
       "dato": "2026-12-19",
