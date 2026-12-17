@@ -1,5 +1,5 @@
 {
-  "oppdatert": "17.12.2026, 08:42",
+  "oppdatert": "17.12.2026, 15:49",
   "tabeller": [
     {
       "navn": "U14B",
@@ -81,7 +81,7 @@
           "lag": "Storhamar",
           "logo": "data/logoer/222143.png",
           "gp": 9,
-          "pts": 9,
+          "pts": 10,
           "gf": 45,
           "ga": 31,
           "diff": 14
@@ -91,7 +91,7 @@
           "lag": "Ski",
           "logo": "data/logoer/92751.png",
           "gp": 9,
-          "pts": 9,
+          "pts": 10,
           "gf": 18,
           "ga": 57,
           "diff": -39

@@ -1,5 +1,5 @@
 {
-  "oppdatert": "17.12.2026, 08:42",
+  "oppdatert": "17.12.2026, 15:49",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1573,10 +1573,10 @@
     },
     {
       "dato": "2026-12-28",
-      "tid": "18:30",
-      "hjemme": "Ringerike IHK",
-      "borte": "Stjernen Hockey Fredrikstad Elite",
-      "arena": "Schjongshallen",
+      "tid": "17:30",
+      "hjemme": "Narvik Ishockeyklubb",
+      "borte": "Stavanger Ishockeyklubb",
+      "arena": "Nordkraft Arena",
       "divisjon": "Elitehockeyligaen",
       "hjemmeMal": null,
       "borteMal": null
@@ -1584,9 +1584,9 @@
     {
       "dato": "2026-12-28",
       "tid": "18:30",
-      "hjemme": "Narvik Ishockeyklubb",
-      "borte": "Stavanger Ishockeyklubb",
-      "arena": "Nordkraft Arena",
+      "hjemme": "Ringerike IHK",
+      "borte": "Stjernen Hockey Fredrikstad Elite",
+      "arena": "Schjongshallen",
       "divisjon": "Elitehockeyligaen",
       "hjemmeMal": null,
       "borteMal": null
