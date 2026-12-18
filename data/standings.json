@@ -1,5 +1,5 @@
 {
-  "oppdatert": "18.12.2026, 21:16",
+  "oppdatert": "19.12.2026, 00:47",
   "tabeller": [
     {
       "navn": "U14B",
@@ -252,6 +252,16 @@
         },
         {
           "plass": 5,
+          "lag": "Frisk Asker/Jutul 2",
+          "logo": "data/logoer/910033.png",
+          "gp": 12,
+          "pts": 8,
+          "gf": 56,
+          "ga": 47,
+          "diff": 9
+        },
+        {
+          "plass": 6,
           "lag": "Kristiansand/Idda",
           "logo": "data/logoer/23868.png",
           "gp": 9,
@@ -261,24 +271,14 @@
           "diff": -5
         },
         {
-          "plass": 6,
-          "lag": "Frisk Asker/Jutul 2",
-          "logo": "data/logoer/910033.png",
-          "gp": 11,
-          "pts": 6,
-          "gf": 40,
-          "ga": 47,
-          "diff": -7
-        },
-        {
           "plass": 7,
           "lag": "Nes",
           "logo": "data/logoer/20599.png",
-          "gp": 9,
+          "gp": 10,
           "pts": 2,
           "gf": 20,
-          "ga": 83,
-          "diff": -63
+          "ga": 99,
+          "diff": -79
         },
         {
           "plass": 8,
