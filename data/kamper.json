@@ -1,5 +1,5 @@
 {
-  "oppdatert": "19.12.2026, 10:49",
+  "oppdatert": "19.12.2026, 16:19",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1518,8 +1518,8 @@
       "borte": "Kongsberg",
       "arena": "Løren hallen",
       "divisjon": "U15C",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 6,
+      "borteMal": 2
     },
     {
       "dato": "2026-12-19",

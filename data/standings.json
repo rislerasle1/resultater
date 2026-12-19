@@ -1,5 +1,5 @@
 {
-  "oppdatert": "19.12.2026, 10:49",
+  "oppdatert": "19.12.2026, 16:19",
   "tabeller": [
     {
       "navn": "U14B",
@@ -10,11 +10,11 @@
           "plass": 1,
           "lag": "Ringerike",
           "logo": "data/logoer/22629.png",
-          "gp": 8,
-          "pts": 21,
-          "gf": 57,
-          "ga": 18,
-          "diff": 39
+          "gp": 9,
+          "pts": 23,
+          "gf": 65,
+          "ga": 19,
+          "diff": 46
         },
         {
           "plass": 2,
@@ -90,11 +90,11 @@
           "plass": 9,
           "lag": "Ski",
           "logo": "data/logoer/92751.png",
-          "gp": 9,
+          "gp": 10,
           "pts": 10,
-          "gf": 18,
-          "ga": 57,
-          "diff": -39
+          "gf": 19,
+          "ga": 65,
+          "diff": -46
         },
         {
           "plass": 10,
@@ -224,11 +224,11 @@
           "plass": 2,
           "lag": "Kongsberg",
           "logo": "data/logoer/860187.png",
-          "gp": 9,
+          "gp": 10,
           "pts": 15,
-          "gf": 62,
-          "ga": 23,
-          "diff": 39
+          "gf": 64,
+          "ga": 29,
+          "diff": 35
         },
         {
           "plass": 3,
@@ -244,11 +244,11 @@
           "plass": 4,
           "lag": "Hasle-Løren",
           "logo": "data/logoer/600633.jpg",
-          "gp": 9,
-          "pts": 11,
-          "gf": 53,
-          "ga": 45,
-          "diff": 8
+          "gp": 10,
+          "pts": 13,
+          "gf": 59,
+          "ga": 47,
+          "diff": 12
         },
         {
           "plass": 5,
