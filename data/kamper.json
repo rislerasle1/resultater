@@ -1,5 +1,5 @@
 {
-  "oppdatert": "19.12.2026, 20:12",
+  "oppdatert": "19.12.2026, 23:25",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1568,8 +1568,8 @@
       "borte": "Vålerenga Ishockey Elite",
       "arena": "Varner Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-28",

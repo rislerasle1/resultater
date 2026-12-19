@@ -1,5 +1,5 @@
 {
-  "oppdatert": "19.12.2026, 20:12",
+  "oppdatert": "19.12.2026, 23:25",
   "tabeller": [
     {
       "navn": "U14B",
@@ -378,14 +378,24 @@
           "plass": 2,
           "lag": "Åsane",
           "logo": "",
-          "gp": 12,
+          "gp": 13,
           "pts": 25,
           "gf": 49,
-          "ga": 37,
-          "diff": 12
+          "ga": 47,
+          "diff": 2
         },
         {
           "plass": 3,
+          "lag": "Rosenborg",
+          "logo": "data/logoer/26600.png",
+          "gp": 12,
+          "pts": 22,
+          "gf": 54,
+          "ga": 34,
+          "diff": 20
+        },
+        {
+          "plass": 4,
           "lag": "Tønsberg",
           "logo": "data/logoer/1011200.jpg",
           "gp": 12,
@@ -393,16 +403,6 @@
           "gf": 41,
           "ga": 37,
           "diff": 4
-        },
-        {
-          "plass": 4,
-          "lag": "Rosenborg",
-          "logo": "data/logoer/26600.png",
-          "gp": 11,
-          "pts": 19,
-          "gf": 44,
-          "ga": 34,
-          "diff": 10
         },
         {
           "plass": 5,
@@ -582,14 +582,24 @@
           "plass": 1,
           "lag": "Vålerenga Elite",
           "logo": "data/logoer/527810.jpg",
-          "gp": 21,
+          "gp": 22,
           "pts": 54,
-          "gf": 87,
-          "ga": 34,
-          "diff": 53
+          "gf": 88,
+          "ga": 38,
+          "diff": 50
         },
         {
           "plass": 2,
+          "lag": "Frisk Asker Elite",
+          "logo": "data/logoer/695546.png",
+          "gp": 22,
+          "pts": 47,
+          "gf": 74,
+          "ga": 41,
+          "diff": 33
+        },
+        {
+          "plass": 3,
           "lag": "Storhamar Elite",
           "logo": "data/logoer/708311.png",
           "gp": 21,
@@ -597,16 +607,6 @@
           "gf": 81,
           "ga": 36,
           "diff": 45
-        },
-        {
-          "plass": 3,
-          "lag": "Frisk Asker Elite",
-          "logo": "data/logoer/695546.png",
-          "gp": 21,
-          "pts": 44,
-          "gf": 70,
-          "ga": 40,
-          "diff": 30
         },
         {
           "plass": 4,
