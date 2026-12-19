@@ -1,5 +1,5 @@
 {
-  "oppdatert": "19.12.2026, 16:19",
+  "oppdatert": "19.12.2026, 20:12",
   "tabeller": [
     {
       "navn": "U14B",
@@ -386,6 +386,16 @@
         },
         {
           "plass": 3,
+          "lag": "Tønsberg",
+          "logo": "data/logoer/1011200.jpg",
+          "gp": 12,
+          "pts": 20,
+          "gf": 41,
+          "ga": 37,
+          "diff": 4
+        },
+        {
+          "plass": 4,
           "lag": "Rosenborg",
           "logo": "data/logoer/26600.png",
           "gp": 11,
@@ -395,7 +405,7 @@
           "diff": 10
         },
         {
-          "plass": 4,
+          "plass": 5,
           "lag": "TIF Viking/Bergen",
           "logo": "",
           "gp": 14,
@@ -405,24 +415,14 @@
           "diff": 7
         },
         {
-          "plass": 5,
-          "lag": "Tønsberg",
-          "logo": "data/logoer/1011200.jpg",
-          "gp": 11,
-          "pts": 17,
-          "gf": 35,
-          "ga": 32,
-          "diff": 3
-        },
-        {
           "plass": 6,
           "lag": "Hasle-Løren Elite",
           "logo": "data/logoer/818491.png",
-          "gp": 11,
+          "gp": 12,
           "pts": 5,
-          "gf": 18,
-          "ga": 66,
-          "diff": -48
+          "gf": 23,
+          "ga": 72,
+          "diff": -49
         },
         {
           "plass": 7,
@@ -590,6 +590,16 @@
         },
         {
           "plass": 2,
+          "lag": "Storhamar Elite",
+          "logo": "data/logoer/708311.png",
+          "gp": 21,
+          "pts": 46,
+          "gf": 81,
+          "ga": 36,
+          "diff": 45
+        },
+        {
+          "plass": 3,
           "lag": "Frisk Asker Elite",
           "logo": "data/logoer/695546.png",
           "gp": 21,
@@ -599,34 +609,24 @@
           "diff": 30
         },
         {
-          "plass": 3,
-          "lag": "Storhamar Elite",
-          "logo": "data/logoer/708311.png",
-          "gp": 20,
-          "pts": 43,
-          "gf": 74,
-          "ga": 34,
-          "diff": 40
-        },
-        {
           "plass": 4,
           "lag": "Stavanger Oilers",
           "logo": "data/logoer/220882.png",
-          "gp": 21,
+          "gp": 22,
           "pts": 35,
-          "gf": 60,
-          "ga": 56,
-          "diff": 4
+          "gf": 61,
+          "ga": 59,
+          "diff": 2
         },
         {
           "plass": 5,
           "lag": "Nidaros",
           "logo": "data/logoer/770066.png",
-          "gp": 19,
-          "pts": 30,
-          "gf": 54,
-          "ga": 54,
-          "diff": 0
+          "gp": 20,
+          "pts": 32,
+          "gf": 58,
+          "ga": 57,
+          "diff": 1
         },
         {
           "plass": 6,
@@ -642,31 +642,31 @@
           "plass": 7,
           "lag": "Narvik",
           "logo": "data/logoer/27416.png",
-          "gp": 21,
+          "gp": 22,
           "pts": 20,
-          "gf": 45,
-          "ga": 74,
-          "diff": -29
+          "gf": 47,
+          "ga": 81,
+          "diff": -34
         },
         {
           "plass": 8,
           "lag": "Ringerike",
           "logo": "data/logoer/22629.png",
-          "gp": 22,
-          "pts": 16,
-          "gf": 40,
-          "ga": 88,
-          "diff": -48
+          "gp": 23,
+          "pts": 17,
+          "gf": 43,
+          "ga": 92,
+          "diff": -49
         },
         {
           "plass": 9,
           "lag": "Lillehammer Elite",
           "logo": "data/logoer/852911.png",
-          "gp": 22,
-          "pts": 11,
-          "gf": 43,
-          "ga": 83,
-          "diff": -40
+          "gp": 23,
+          "pts": 14,
+          "gf": 46,
+          "ga": 84,
+          "diff": -38
         },
         {
           "plass": 10,

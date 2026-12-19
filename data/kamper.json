@@ -1,5 +1,5 @@
 {
-  "oppdatert": "19.12.2026, 16:19",
+  "oppdatert": "19.12.2026, 20:12",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1528,8 +1528,8 @@
       "borte": "Tønsberg og Omegn Ishockeyklubb",
       "arena": "Løren hallen",
       "divisjon": "2. divisjon menn",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 5,
+      "borteMal": 6
     },
     {
       "dato": "2026-12-19",
@@ -1538,8 +1538,8 @@
       "borte": "Stavanger Ishockeyklubb",
       "arena": "Eidsiva Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 3,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-19",
@@ -1548,8 +1548,8 @@
       "borte": "Ringerike IHK",
       "arena": "Leangen Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 3
     },
     {
       "dato": "2026-12-19",
@@ -1558,8 +1558,8 @@
       "borte": "Narvik Ishockeyklubb",
       "arena": "CC-Amfi",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 7,
+      "borteMal": 2
     },
     {
       "dato": "2026-12-19",
