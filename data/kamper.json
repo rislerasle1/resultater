@@ -1,5 +1,5 @@
 {
-  "oppdatert": "28.12.2026, 09:38",
+  "oppdatert": "28.12.2026, 20:41",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1578,8 +1578,8 @@
       "borte": "Stavanger Ishockeyklubb",
       "arena": "Nordkraft Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 3
     },
     {
       "dato": "2026-12-28",

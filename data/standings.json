@@ -1,5 +1,5 @@
 {
-  "oppdatert": "28.12.2026, 09:38",
+  "oppdatert": "28.12.2026, 20:41",
   "tabeller": [
     {
       "navn": "U14B",
@@ -612,11 +612,11 @@
           "plass": 4,
           "lag": "Stavanger Oilers",
           "logo": "data/logoer/220882.png",
-          "gp": 22,
-          "pts": 35,
-          "gf": 61,
-          "ga": 59,
-          "diff": 2
+          "gp": 23,
+          "pts": 38,
+          "gf": 64,
+          "ga": 61,
+          "diff": 3
         },
         {
           "plass": 5,
@@ -642,11 +642,11 @@
           "plass": 7,
           "lag": "Narvik",
           "logo": "data/logoer/27416.png",
-          "gp": 22,
+          "gp": 23,
           "pts": 20,
-          "gf": 47,
-          "ga": 81,
-          "diff": -34
+          "gf": 49,
+          "ga": 84,
+          "diff": -35
         },
         {
           "plass": 8,
