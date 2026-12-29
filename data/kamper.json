@@ -1,5 +1,5 @@
 {
-  "oppdatert": "28.12.2026, 20:41",
+  "oppdatert": "29.12.2026, 03:44",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1588,8 +1588,8 @@
       "borte": "Stjernen Hockey Fredrikstad Elite",
       "arena": "Schjongshallen",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 5
     },
     {
       "dato": "2026-12-28",
@@ -1598,8 +1598,8 @@
       "borte": "Lillehammer Ishockeyklubb Elite",
       "arena": "Leangen Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 1
     },
     {
       "dato": "2026-12-28",
@@ -1608,8 +1608,8 @@
       "borte": "Storhamar IL Ishockeygruppen Elite",
       "arena": "Varner Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 0,
+      "borteMal": 3
     },
     {
       "dato": "2026-12-30",
