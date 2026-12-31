@@ -1,5 +1,5 @@
 {
-  "oppdatert": "30.12.2026, 20:51",
+  "oppdatert": "31.12.2026, 01:50",
   "kamper": [
     {
       "dato": "2026-09-16",
@@ -1618,8 +1618,8 @@
       "borte": "Ringerike IHK",
       "arena": "Eidsiva Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 4,
+      "borteMal": 3
     },
     {
       "dato": "2026-12-30",
@@ -1628,8 +1628,8 @@
       "borte": "IF Frisk Asker Hockey",
       "arena": "Stjernehallen",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 1,
+      "borteMal": 4
     },
     {
       "dato": "2026-12-30",
@@ -1638,8 +1638,8 @@
       "borte": "Nidaros Ishockeyklubb",
       "arena": "DNB Arena",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 5,
+      "borteMal": 4
     },
     {
       "dato": "2026-12-30",
@@ -1648,8 +1648,8 @@
       "borte": "Vålerenga Ishockey Elite",
       "arena": "CC-Amfi",
       "divisjon": "Elitehockeyligaen",
-      "hjemmeMal": null,
-      "borteMal": null
+      "hjemmeMal": 2,
+      "borteMal": 3
     },
     {
       "dato": "2027-01-03",

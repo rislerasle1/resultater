@@ -1,5 +1,5 @@
 {
-  "oppdatert": "30.12.2026, 20:51",
+  "oppdatert": "31.12.2026, 01:50",
   "tabeller": [
     {
       "navn": "U14B",
@@ -582,61 +582,61 @@
           "plass": 1,
           "lag": "Vålerenga Elite",
           "logo": "data/logoer/527810.jpg",
-          "gp": 22,
-          "pts": 54,
-          "gf": 88,
-          "ga": 38,
-          "diff": 50
+          "gp": 23,
+          "pts": 57,
+          "gf": 91,
+          "ga": 40,
+          "diff": 51
         },
         {
           "plass": 2,
-          "lag": "Storhamar Elite",
-          "logo": "data/logoer/708311.png",
-          "gp": 22,
-          "pts": 49,
-          "gf": 84,
-          "ga": 36,
-          "diff": 48
+          "lag": "Frisk Asker Elite",
+          "logo": "data/logoer/695546.png",
+          "gp": 24,
+          "pts": 50,
+          "gf": 78,
+          "ga": 45,
+          "diff": 33
         },
         {
           "plass": 3,
-          "lag": "Frisk Asker Elite",
-          "logo": "data/logoer/695546.png",
+          "lag": "Storhamar Elite",
+          "logo": "data/logoer/708311.png",
           "gp": 23,
-          "pts": 47,
-          "gf": 74,
-          "ga": 44,
-          "diff": 30
+          "pts": 49,
+          "gf": 86,
+          "ga": 39,
+          "diff": 47
         },
         {
           "plass": 4,
           "lag": "Stavanger Oilers",
           "logo": "data/logoer/220882.png",
-          "gp": 23,
-          "pts": 38,
-          "gf": 64,
-          "ga": 61,
-          "diff": 3
+          "gp": 24,
+          "pts": 40,
+          "gf": 69,
+          "ga": 65,
+          "diff": 4
         },
         {
           "plass": 5,
           "lag": "Nidaros",
           "logo": "data/logoer/770066.png",
-          "gp": 21,
-          "pts": 35,
-          "gf": 62,
-          "ga": 58,
-          "diff": 4
+          "gp": 22,
+          "pts": 36,
+          "gf": 66,
+          "ga": 63,
+          "diff": 3
         },
         {
           "plass": 6,
           "lag": "Stjernen Elite",
           "logo": "data/logoer/695363.png",
-          "gp": 22,
+          "gp": 23,
           "pts": 28,
-          "gf": 62,
-          "ga": 69,
-          "diff": -7
+          "gf": 63,
+          "ga": 73,
+          "diff": -10
         },
         {
           "plass": 7,
@@ -652,21 +652,21 @@
           "plass": 8,
           "lag": "Ringerike",
           "logo": "data/logoer/22629.png",
-          "gp": 24,
-          "pts": 17,
-          "gf": 45,
-          "ga": 97,
-          "diff": -52
+          "gp": 25,
+          "pts": 18,
+          "gf": 48,
+          "ga": 101,
+          "diff": -53
         },
         {
           "plass": 9,
           "lag": "Lillehammer Elite",
           "logo": "data/logoer/852911.png",
-          "gp": 24,
-          "pts": 14,
-          "gf": 47,
-          "ga": 88,
-          "diff": -41
+          "gp": 25,
+          "pts": 16,
+          "gf": 51,
+          "ga": 91,
+          "diff": -40
         },
         {
           "plass": 10,
